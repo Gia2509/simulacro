@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ana García",
+      "email": "manager@empresa.com",
+      "password": "manager123",
+      "role": "manager",
+      "avatar": "AG"
+    },
+    {
+      "id": 2,
+      "name": "Carlos López",
+      "email": "carlos@empresa.com",
+      "password": "colab123",
+      "role": "collaborator",
+      "avatar": "CL"
+    },
+    {
+      "id": 3,
+      "name": "María Torres",
+      "email": "maria@empresa.com",
+      "password": "colab123",
+      "role": "collaborator",
+      "avatar": "MT"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Sistema ERP Corporativo",
+      "description": "Implementación completa del sistema ERP para gestión de recursos empresariales, incluyendo módulos de contabilidad, RRHH y logística.",
+      "status": "active",
+      "createdAt": "2024-01-15",
+      "responsibleId": 2,
+      "responsibleName": "Carlos López"
+    },
+    {
+      "id": 2,
+      "name": "App Mobile E-commerce",
+      "description": "Desarrollo de aplicación móvil para plataforma de comercio electrónico con React Native, integración de pagos y notificaciones push.",
+      "status": "active",
+      "createdAt": "2024-02-20",
+      "responsibleId": 3,
+      "responsibleName": "María Torres"
+    },
+    {
+      "id": 3,
+      "name": "Migración Cloud AWS",
+      "description": "Migración de infraestructura on-premise hacia servicios cloud de AWS, incluyendo bases de datos, servidores y sistemas de backup.",
+      "status": "completed",
+      "createdAt": "2024-01-05",
+      "responsibleId": 2,
+      "responsibleName": "Carlos López"
+    },
+    {
+      "id": 4,
+      "name": "Dashboard Analytics",
+      "description": "Creación de panel de control con métricas en tiempo real, visualizaciones interactivas y reportes exportables para dirección.",
+      "status": "pending",
+      "createdAt": "2024-03-10",
+      "responsibleId": 3,
+      "responsibleName": "María Torres"
+    },
+    {
+      "id": 5,
+      "name": "API Gateway Microservicios",
+      "description": "Diseño e implementación de API Gateway para orquestar comunicación entre microservicios con autenticación OAuth2.",
+      "status": "active",
+      "createdAt": "2024-03-01",
+      "responsibleId": 2,
+      "responsibleName": "Carlos López"
+    }
+  ]
+}
